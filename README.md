@@ -39,7 +39,7 @@ TechKraft_AI_Assessment/
 ### 1. Clone the repository
 
 ```bash
-git clone <https://github.com/anujarai186-ui/TechKraft_AI_Assessment.git>
+git clone https://github.com/anujarai186-ui/TechKraft_AI_Assessment.git
 cd TechKraft_AI_Assessment
 ```
 
