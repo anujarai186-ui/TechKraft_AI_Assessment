@@ -28,7 +28,7 @@ Using only the context above, provide a clear and accurate answer to the employe
 
 Temperature controls how predictable or varied a model's responses are. A lower temperature makes responses more consistent, while a higher temperature allows more creativity. Top_p controls the range of likely next-word choices the model can consider.
 
-For an internal HR assistant, I would use a temperature of **0.1** and keep top_p at **1.0**. The low temperature helps produce consistent and factual responses, which is important when explaining company policies. A highly creative response is unnecessary because employees need reliable information, not opinions or assumptions.
+For an internal HR assistant, I would use a temperature of **0.1** and keep top_p at **1.0**. The low temperature helps produce consistent and factual responses, which is important when explaining company policies. A highly creative response is unnecessary because employees need reliable information, not opinions or assumptions.For an internal HR assistant, I would use a temperature of **0.1** and keep top_p at **1.0**. The low temperature helps produce consistent and factual responses, which is important when explaining company policies. A highly creative response is unnecessary because employees need reliable information, not opinions or assumptions. I keep top_p at 1.0 so the model can consider its normal range of likely responses, while the low temperature controls randomness.
 
 ## Scenario B: RAG & Chunking Strategy
 
@@ -51,5 +51,7 @@ The system prompt should remain separate from employee questions and retrieved d
 **2. Enforce access control in the Python application**
 
 The application should check employee permissions before retrieving or sharing documents. For example, an ordinary employee should not be able to retrieve confidential salary records unless they have the required authorization. Sensitive information and system instructions should never be included in the context unnecessarily.
+
+These authorization checks should be enforced in the Python backend before retrieving documents, rather than relying only on the language model to decide what information an employee can access.
 
 These safeguards reduce the risk of prompt injection and help protect confidential company information.
