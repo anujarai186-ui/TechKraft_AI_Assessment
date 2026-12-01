@@ -1,4 +1,4 @@
-# TechKraft AI Intern Assessment
+# AI Assessment
 
 ## Project Overview
 
